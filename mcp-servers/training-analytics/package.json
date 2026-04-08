@@ -1,0 +1,29 @@
+{
+  "name": "mcp-server-training-analytics",
+  "version": "0.1.0",
+  "description": "MCP server for climbing training analytics, progress tracking, and injury prevention",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "climbing",
+    "training",
+    "analytics",
+    "progress"
+  ],
+  "author": "wann",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.6",
+    "typescript": "^5.8.2"
+  }
+}

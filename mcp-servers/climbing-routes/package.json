@@ -1,0 +1,28 @@
+{
+  "name": "mcp-server-climbing-routes",
+  "version": "0.1.0",
+  "description": "MCP server for managing climbing routes, grades, and recommendations",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "climbing",
+    "routes",
+    "bouldering"
+  ],
+  "author": "wann",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.6",
+    "typescript": "^5.8.2"
+  }
+}

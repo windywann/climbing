@@ -1,0 +1,45 @@
+{
+  "mcpServers": {
+    "sqlite": {
+      "command": "uvx",
+      "args": ["mcp-server-sqlite", "--db-path", "/Users/wann/Documents/climbing/Data/climbing.db"]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/wann/Documents/climbing/Photos",
+        "/Users/wann/Documents/climbing/Docs"
+      ],
+      "env": {
+        "DEBUG": "*"
+      }
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "env": {
+        "DEBUG": "*"
+      }
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    },
+    "climbing-routes": {
+      "command": "node",
+      "args": ["/Users/wann/Documents/climbing/mcp-servers/climbing-routes/dist/index.js"]
+    },
+    "training-analytics": {
+      "command": "node",
+      "args": ["/Users/wann/Documents/climbing/mcp-servers/training-analytics/dist/index.js"]
+    }
+  }
+}
